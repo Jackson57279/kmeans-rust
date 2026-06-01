@@ -1,0 +1,18 @@
+[package]
+name = "kmeans"
+version = "0.1.0"
+edition = "2021"
+description = "From-scratch K-Means clustering in Rust (Lloyd + k-means++)"
+license = "MIT"
+
+[lib]
+name = "kmeans"
+path = "src/lib.rs"
+
+[[bin]]
+name = "demo"
+path = "src/bin/demo.rs"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
